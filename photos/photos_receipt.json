@@ -1,0 +1,55 @@
+{
+ "slug": "manyaman-bakeshop",
+ "biz": "Man Yaman Bake Shop",
+ "matched_name": "Man Yaman Bake Shop\\",
+ "matched_addr": "",
+ "fid": "0x89e6f75f83e32cc1:0x1562d3063c1081eb",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-03T13:27:03-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "bytes": 249587,
+   "w": 900,
+   "h": 675,
+   "sha256": "0b8c3dd06a059ee5"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 97888,
+   "w": 900,
+   "h": 675,
+   "sha256": "fd18fc6eb52ed1a0"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 101289,
+   "w": 900,
+   "h": 675,
+   "sha256": "a31d99c9de4b1420"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 275147,
+   "w": 900,
+   "h": 675,
+   "sha256": "eee0248d9a23030f"
+  },
+  {
+   "file": "photo-5.jpg",
+   "bytes": 241257,
+   "w": 900,
+   "h": 675,
+   "sha256": "159f329c7aafab2a"
+  },
+  {
+   "file": "photo-6.jpg",
+   "bytes": 205128,
+   "w": 900,
+   "h": 675,
+   "sha256": "375a670aeb7a62bf"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
